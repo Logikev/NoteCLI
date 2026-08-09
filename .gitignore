@@ -1,0 +1,4 @@
+note
+dist/
+.DS_Store
+*.tmp
