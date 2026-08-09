@@ -5,7 +5,7 @@
 NoteCLI is a local-first command-line note app for keeping project knowledge beside your work. It is built for architecture decisions, meeting notes, troubleshooting logs, research, daily notes, commands, and technical context that normally gets scattered across chat, docs, tickets, and memory.
 
 ```bash
-note init "Client Portal"
+note init "Client Portal" --path my_path
 cd client-portal
 note n "Architecture decisions" --tag decision
 note n "Meeting with Tony" --tag meeting
